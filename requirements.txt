@@ -1,0 +1,21 @@
+# CNN Image Classifier — Dépendances Python
+# Installation : pip install -r requirements.txt
+#
+# Pour GPU (CUDA 12.1), installer PyTorch séparément :
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+# Deep Learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Traitement d'images
+Pillow>=10.0.0
+
+# Calcul numérique
+numpy>=1.24.0
+
+# Métriques et analyse
+scikit-learn>=1.3.0
+
+# Visualisation
+matplotlib>=3.7.0
